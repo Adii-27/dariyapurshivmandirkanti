@@ -196,7 +196,7 @@ ADITYA KUMAR
 
 GitHub: https://github.com/Adii-27
 
-LinkedIn: https://www.linkedin.com/in/aditya-kumar-ba5424422?utm_source=share_via&utm_content=profile&utm_medium=member_android
+LinkedIn: https://www.linkedin.com/in/adityakumar027
 
 
 ## 📄 License
