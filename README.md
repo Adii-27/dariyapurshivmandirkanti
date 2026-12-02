@@ -1,11 +1,14 @@
+<div align="center">
+
 # Dariyapur Shiv Mandir Kanti
 
-A modern, responsive, and SEO-optimized temple website built with React, TypeScript, Tailwind CSS, and Sanity CMS.
-Designed to provide devotees and visitors with an engaging digital experience through dynamic content management, beautiful galleries, community updates, and essential temple information.
+### Official Temple Website
 
-🌐Live Website: https://dariyapurshivmandirkantiorg.vercel.app
+[![Website Preview](screenshots/homepage.png)](https://dariyapurshivmandirkantiorg.vercel.app/)
 
-📂GitHub Repository: https://github.com/Adii-27/dariyapurshivmandirkanti
+**[Visit Live Website](https://dariyapurshivmandirkantiorg.vercel.app/)**
+
+</div>
 
 
 #Overview
