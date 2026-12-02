@@ -112,6 +112,21 @@ dariyapurshivmandirkanti/
 
 ---
 
+
+## Website Preview
+
+### About Temple
+![About Temple](screenshots/about.png)
+
+### WikiMedia
+![Gallery](screenshots/WikiMedia.png)
+
+### Mobile View
+![Mobile View](screenshots/mobileview1.png)
+
+![Mobile View](screenshots/mobileview2.png)
+
+
 #Getting Started
 
 1. Clone the Repository
@@ -195,7 +210,7 @@ git push origin feature/your-feature
 
 ## 👨‍💻 Developer
 
-ADITYA KUMAR
+Aditya Kumar
 
 GitHub: https://github.com/Adii-27
 
